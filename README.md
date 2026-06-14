@@ -6,7 +6,7 @@
         />
     </a>
 
-### Backend Developer • Integraciones • Automatización • Event-Driven Systems
+### Backend Developer • Integraciones • Automatización • Arquitectura de Software
 
 <p>
 🚀 Construyendo herramientas que reducen fricción operacional,
@@ -28,7 +28,7 @@ Me gusta construir sistemas que:
 - Mejoren la eficiencia de workflows complejos.
 - Procesen grandes volúmenes de información de forma óptima.
 
-Disfruto especialmente trabajar en arquitecturas orientadas a eventos, procesamiento de datos e integración de IA en entornos de producción.
+Disfruto especialmente trabajar en arquitecturas orientadas a eventos, procesamiento de datos en entornos de producción.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0,282a36&customColorList=0,bd93f9,ff79c6&height=4&section=header" width="100%" />
 
@@ -61,12 +61,13 @@ Disfruto especialmente trabajar en arquitecturas orientadas a eventos, procesami
 <img src="https://img.shields.io/badge/Java-282a36?style=flat-square&logo=openjdk&logoColor=ff5555" alt="Java" />
 <img src="https://img.shields.io/badge/Groovy_/_Grails-282a36?style=flat-square&logo=apachegroovy&logoColor=619cbd" alt="Groovy" />
 <img src="https://img.shields.io/badge/Ruby_on_Rails-282a36?style=flat-square&logo=rubyonrails&logoColor=cc0000" alt="Rails" />
-<img src="https://img.shields.io/badge/Node.js-282a36?style=flat-square&logo=nodedotjs&logoColor=50fa7b" alt="Node" />
-<img src="https://img.shields.io/badge/TypeScript-282a36?style=flat-square&logo=typescript&logoColor=8be9fd" alt="TypeScript" />
+<img src="https://img.shields.io/badge/JavaScript-282a36?style=flat-square&logo=javascript&logoColor=f7df1e" alt="JavaScript" />
+<img src="https://img.shields.io/badge/Ext_JS-282a36?style=flat-square&logo=sencha&logoColor=86bc40" alt="Ext JS" />
 </p>
 
-### ⚙️ Integración & Messaging
+### ⚙️ Integración & Mensajeria
 - REST APIs
+- SOAP Web Services
 - Mirth Connect
 - MuleSoft
 - ActiveMQ / RabbitMQ
@@ -74,7 +75,10 @@ Disfruto especialmente trabajar en arquitecturas orientadas a eventos, procesami
 ### 🗄️ Bases de Datos & Infraestructura
 - PostgreSQL / MySQL
 - Docker / Linux
-- Pipelines CI/CD
+- CI/CD Pipelines
+- GitHub Actions
+- Apache Tomcat
+- AWS S3
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0,282a36&customColorList=0,bd93f9,ff79c6&height=4&section=header" width="100%" />
 
@@ -82,6 +86,6 @@ Disfruto especialmente trabajar en arquitecturas orientadas a eventos, procesami
 
 <div align="center">
     <a href="https://git.io/streak-stats">
-        <img src="https://streak-stats.demolab.com?user=boghus&theme=dracula&locale=es" alt="GitHub Streak" />
+        <img src="https://streak-stats.demolab.com/?user=boghus&theme=dracula&locale=es&exclude_days=Sun%2CSat" alt="GitHub Streak" />
     </a>
 </div>
